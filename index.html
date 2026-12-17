@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="build" content="v1">
+<meta name="robots" content="noindex">
+<title>Static Hosting Test</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand"><span class="dot"></span>static hosting test</div>
+    <h1 id="host"></h1>
+    <p class="muted">HTTPS, protocol, MIME types, compresie, cache, 304, range requests, 404, dotfiles și viteză. Totul rulează din browser, fără backend.</p>
+    <div class="actions">
+      <button id="run">Rulează din nou</button>
+      <button id="copy" class="ghost">Copiază raportul</button>
+    </div>
+  </header>
+
+  <section class="summary" id="summary"></section>
+
+  <section class="card">
+    <table id="results">
+      <thead><tr><th></th><th>Test</th><th>Rezultat</th><th>Detalii</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Headere răspuns pentru index.html</h2>
+    <pre id="headers">…</pre>
+  </section>
+
+  <footer class="muted">build <code id="build"></code> · schimbă <code>&lt;meta name="build"&gt;</code> la redeploy ca să vezi dacă HTML-ul vechi rămâne în cache</footer>
+</main>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
